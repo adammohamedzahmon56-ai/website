@@ -1,0 +1,2986 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 6000px;
+    
+}
+.parent{
+    background-color: rgb(59, 59, 227);
+    width: 100%;
+    height: 56px;
+     position: relative; 
+    /* padding: 0 15px; */
+
+
+}
+
+.div input{
+     width: 200px;
+     height: 30px;
+     margin-top:9px;
+     display: inline-block;
+
+}
+.div i{
+    position: absolute;
+    top: 8px;
+    left: 10px;
+}
+ul{
+    float: right;
+    margin-top: 20px;
+    margin-right: 20px;
+
+
+}
+a{
+   display: inline-block;  
+    text-decoration: none; 
+   color: rgb(255, 255, 255);
+   float: right;
+ margin-right:10px ;
+}
+ul li{
+     display: inline-block;
+    width: 50px;
+}
+.div{
+     display: inline-block; 
+    position: relative;
+    width: 350px;
+    margin-left: 15px;
+    
+}
+
+ul li{
+margin-left: 50px;
+position: relative;
+font-weight: bolder;
+}
+.parent i{
+    color: rgb(255, 255, 255);
+}
+.div i{
+    color:rgb(3, 3, 3) ;
+    
+}
+input{
+    border-radius: 10px;
+    border: 2px white solid;
+}
+.center{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    width: 100%;
+    height: 100vh;
+background-repeat: no-repeat;
+background-size: cover;
+ background-image: url(../c/img/img.jpg)
+ 
+
+}
+.space{
+ display: flex;
+flex-direction: column;
+justify-content: center;
+align-content: center;
+width: 700px;
+height: 300px;
+}
+h1 , p , button{
+    color: white;
+}
+h1{
+    margin: auto;
+    font-size: 40;
+    font-weight: bolder;
+}
+p{
+    margin: auto;
+    opacity: 0.8;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.fixed{
+    position: fixed;
+    background-color: rgb(100, 100, 218);
+    width: 100%;
+    opacity: 0.8;
+}
+.one{
+width: 100px;
+height: 30px;
+margin-right: 20px;
+color: black;
+background-color: white;
+border: 2px white solid;
+border-radius: 5px;
+}
+.one:hover{
+    opacity:0.5 ;
+}
+.two{
+width: 100px;
+height: 30px;
+color:white;
+  background-color: rgb(100, 100, 218);
+border: 2px rgb(100, 100, 218) solid;
+border-radius: 5px;
+}
+.two:hover{
+    opacity:0.5 ;
+}
+
+
+
+
+.sectionone .p{
+text-align: center;
+font-size: 30px;
+color: black;
+}
+.sectionone .line{
+    inline-size: 70px;
+    block-size: 3px;
+    background-color: blue;
+    margin:10px auto;
+}
+.sectionone .opl  .i,.l,.m{
+inline-size: 30%;
+block-size: 300px;
+border: solid black 3px;
+float: inline-start;
+}
+.sectionone .opl  .i{
+    margin-inline-start: 5%;
+    margin-inline-end: 5%;
+}
+h2{
+    text-align: center;
+}
+/* .m:hover::before{
+    content:"";
+    background-color: rgb(181, 132, 227);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+
+}
+.m::after{
+    content:"";
+    background-color: rgb(181, 132, 227);
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0px;
+    height: 100%;
+transition: 2s;
+    opacity: 0;
+    visibility: hidden;
+} */
+ .m::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .m:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .m{
+    position: relative;
+}
+ .l::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .l:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+.i{
+    position: relative;
+} 
+ .i::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .i:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+.l{
+    position: relative;
+}
+
+.glass{
+    font-size: 60px;
+  margin-left: 45%;
+}
+body .class{
+    width: 100%;
+    height: 100%;
+}
+
+
+.google p{
+text-align: center;
+color: black;
+}
+
+.google div{
+    margin-top: 20px;
+}
+
+.opl{
+    display: flex;
+    justify-content:space-around;
+}
+
+.m{
+    margin-left: 50px;
+}
+.l{
+    margin-right: 50px;
+}
+
+.m , .i , .l{
+    border-radius: 10px;
+}
+.opl h4{
+    color: blue;
+    margin-left: 40%;
+}
+.google i{
+color: black;
+font-size: x-large;
+margin-bottom: 40px;
+padding: 10px;
+margin-left: 40%;
+}
+.width{
+    width: 80%;
+    height: 500px;
+    background-color:  rgb(211, 192, 228);
+display: flex;
+justify-content:    space-around;
+align-content: space-around;
+margin: auto;
+flex-wrap: wrap;
+flex-direction: row;
+}
+.img .five , .img .six , .img .seven , .img .eight , .img .nine , .img .ten {
+    width: 298px;
+    height: 200px;
+
+}
+.m , .i , .l{
+    margin-bottom: 100px;
+}
+.img{
+    width: 100%;
+    height: 600px;
+     background-color:  rgb(211, 192, 228);
+     margin-bottom: 200px;
+}
+.img h2{
+    color: black;
+text-align: center;
+font-size: 30px;
+}
+.linetwo{
+          inline-size: 70px;
+    block-size: 3px;
+    background-color: blue;
+    margin:10px auto;  
+}
+.five{
+background-image: url(../c/img/one.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.five:hover{
+background-image:url(../c/img/one\ one.png) ;
+}
+.six{
+background-image: url(../c/img/two.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.six:hover{
+  background-image:url(../c/img/two\ two.png) ;  
+}
+.seven{
+    background-image: url(../c/img/three.jpg);
+    background-repeat: no-repeat;
+background-size: cover;
+}
+.seven:hover{
+    background-image:url(../c/three\img/three.png) ;
+}
+.eight{
+background-image: url(../c/img/eight.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.eight:hover{
+    background-image:url(../c/img/eight\ eight.png) ;
+}
+.nine{
+background-image: url(../c/img/nine.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.nine:hover{
+  background-image:url(../c/img/nine\ nine.png) ;  
+}
+.ten{
+background-image: url(../c/img/ten.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.ten:hover{
+  background-image:url(../c/img/ten\ ten.png) ;  
+}
+
+
+.icon , .music , .shopping , .mark , .track , .gift{
+    width: 80%;
+    height: 500px;
+    /* background-color:  rgb(211, 192, 228); */
+display: flex;
+justify-content:    space-around;
+align-content: space-around;
+/* margin: auto; */
+flex-wrap: wrap;
+flex-direction: row;
+}
+.icon .crown , .icon .music , .icon .shopping , .icon .mark , .icon .track , .icon .gift {
+    width: 320px;
+    height: 230px;
+    border: 2px rgb(181, 132, 227) solid;
+    border-radius: 5px;
+
+}
+.icon , .music , .shopping , .mark , .track , .gift{
+    /* margin-top: 100px; */
+    width: 100%;
+    height: 600px;
+    
+}
+.icon h2{
+    color: black;
+text-align: center;
+font-size: 30px;
+}
+.linethree{
+          inline-size: 70px;
+    block-size: 3px;
+    background-color: blue;
+    margin:10px auto;  
+}
+/* .man{
+    width: 30px;
+    height: 100%;
+    background-color: black;
+} */
+.music h3 , .music p , .shopping h3 , .shopping p , .mark h3 , .mark p , .track h3 , .track p , .gift h3 , .gift p{
+    margin-left: 30px;
+width: 200px;
+}
+ .mark p , .shopping p , .mark p , .track p , .gift p{
+margin-top: 10px;
+}
+.crown  , .mark  , .shopping  , .mark  , .track  , .gift{
+    margin: auto;
+} 
+/* .crown p h3{
+    margin: auto;
+} */
+/* .crown .man{
+    margin: auto;
+    margin-top: 30%;
+    text-align: center;
+} */
+/* .crown{
+    display: flex;
+    justify-content: center;
+} */
+/* .crown i{
+    margin-top: 5%;
+} */
+.music i , .shopping i  , .mark i   , .track i , .gift i{
+    margin-top: 5%;
+}
+.mark , .track , .gift{
+    margin: auto;
+}
+/* .music p {
+
+    margin-top: 20px;
+} */
+
+.crown h3 , .crown p{
+    margin-left: 20%;
+}
+.crown h3{
+    margin-top: 5%;
+}
+.crown i{
+    /* margin-left: 10%; */
+    /* margin-top: 10%; */
+}
+.come p{
+    opacity: 0.5;
+    color: black;
+    margin-top: 48px;
+}
+.track{
+    margin: auto;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.music p , .crown p , .crown h3{
+    margin-left: 30%;
+}
+.music h3{
+    margin-top: 30px;
+}
+/* .crown h3{
+    margin-top: 10px;
+} */
+.man {
+    display: inline-block;
+}
+.music .p{
+    margin-top: 10px;
+}
+/* .crown p , .crown h3{
+display: block;
+} */
+.icon i{
+    color: rgb(74, 74, 231);
+    margin-top: 30px;
+    display: inline-block;
+}
+.crown h3{
+margin-top: 0px;
+}
+.icon i{
+    margin-top: 1px;
+    font-size: x-large;
+}
+
+.music h3{
+    margin-top: 14px;
+}
+.music p{
+    margin-top: 50px;
+}
+.shopping i{
+    margin-top: 0px;
+}
+
+.mark , .track , .gift{
+    margin-top: 50px;
+}
+
+.Adam{
+    width: 100%;
+    height: 600px;
+     /* background-color:  rgb(211, 192, 228); */
+     margin-top: 200px;
+}
+.come{
+    width: 90%;
+    height: 500px;
+    /* background-color: aqua; */
+    margin: auto;
+    margin-top: 50px;
+}
+.first{
+    width: 50%;
+    height: 100%;
+
+}
+.first h1{
+    color: black;
+}
+.moka{
+    width: 70px;
+    height: 2px;
+    background-color: blue;
+}
+.first p{
+    opacity: 0.8;
+}
+.first h3{
+    opacity: 0.5;
+    font-size:small;
+    margin-top: 20px;
+}
+.end{
+    width: 50%;
+    height: 100%;
+}
+.first , .end{
+    float: left;
+}
+.top{
+    width: 350px;
+    height: 450px;
+    background-image: url(../c/img/jar.jpg);
+    margin: auto;
+}
+.moon , .sun , .can{
+    width: 20px;
+    height: 20px;
+    background-color: rgb(71, 67, 74);
+    margin-left: 5px;
+    border-radius: 10px;
+    float: left;
+    margin-top: 10px;
+    margin: auto;
+}
+.moon{
+    margin-left: 45%;
+}
+.sun{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.sun:hover , .can:hover{
+    background-color: rgb(181, 132, 227);
+}
+.moon{
+       width: 20px;
+    height: 20px; 
+        border-radius: 10px;
+}
+/* .sun , .moon , .can{
+        width: 20px;
+    height: 20px;
+    margin-left: 5px;
+    border-radius: 10px;
+    float: left;
+    margin-top: 10px;
+    margin: auto;
+} */
+.moon{
+    background-color: rgb(181, 132, 227);
+}
+ .music::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .music:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .music{
+    position: relative;
+}
+ .shopping::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .shopping:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .shopping{
+    position: relative;
+}
+ .mark::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .mark:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .mark{
+    position: relative;
+}
+ .track::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .track:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .track{
+    position: relative;
+}
+ .gift::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .gift:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .gift{
+    position: relative;
+}
+ul li::after{
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: -4px;
+    width: 0%;
+    height: 5px;
+    background-color: #f9f;
+    opacity: 0;
+    visibility: hidden;
+    transition: 2s;
+}
+ul .left::after{
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: -25px;
+    width: 0%;
+    height: 5px;
+    background-color: #f9f;
+        opacity: 0;
+    visibility: hidden;
+       transition: 2s;
+}
+ul .bottom::after{
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: -25px;
+    width: 0%;
+    height: 5px;
+    background-color: #f9f;
+        opacity: 0;
+    visibility: hidden;
+       transition: 2s;
+}
+ul li:hover::after{
+    opacity: 1;
+    visibility: visible;
+    width: 100%;
+}
+
+ul .left:hover::after{
+    opacity: 1;
+    visibility: visible;
+    width: 100%;
+}
+ul .bottom:hover::after{
+    opacity: 1;
+    visibility: visible;
+    width: 100%;
+}
+
+.hover{
+    width: 100%;
+    height: 500px;
+    margin-top: 50px;
+}
+.hover h1{
+text-align: center;
+    color: black;
+}
+.hover .go{
+    width: 80px;
+    height: 5px;
+    background-color: blue;
+    margin: auto;
+    margin-top: 20px;
+}
+.hover .old , .hover .women , .hover .new{
+    width: 30%;
+    height: 480px;
+    border: 2px solid  rgb(181, 132, 227);
+    margin: auto;
+    float: left;
+    border-radius: 5px;
+    margin-top: 40px;
+    margin-left: 3%;
+}
+.women{
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.old .img1{
+    width: 70%;
+    height: 250px;
+    background-image: url(../c/img/old.jpg);
+margin: auto;
+background-repeat: no-repeat;
+background-size: contain;
+margin-top: 10px;
+}
+.old .lolo , .old i{
+    margin-top: -60;
+    opacity: 1;
+    font-size: small;
+    color: rgb(0, 0, 255);
+    opacity: 1;
+}
+.old .lolo{
+        color: rgb(0, 0, 0);
+}
+.old i{
+    margin-left: 15%;
+}
+.old h2{
+    margin: auto;
+    margin-top: 15px;
+    font-size: large;
+}
+.ali{
+    margin: auto;
+    color: black;
+    opacity: 0.8;
+    font-size:smaller;
+    margin-top: 15px;
+}
+.blue{
+    color:blue;
+margin-left:2px ;
+margin-top: 20px;
+}
+ .old::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .old:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .old{
+    position: relative;
+}
+
+
+.women .img2{
+    width: 70%;
+    height: 250px;
+    background-image: url(../c/img/women.jpg);
+margin: auto;
+background-repeat: no-repeat;
+background-size: contain;
+margin-top: 10px;
+}
+.women .lolo , .women i{
+    margin-top: -60;
+    opacity: 1;
+    font-size: small;
+    color: rgb(0, 0, 255);
+    opacity: 1;
+}
+.women .lolo{
+        color: rgb(0, 0, 0);
+}
+.women i{
+    margin-left: 15%;
+}
+.women h2{
+    margin: auto;
+    margin-top: 15px;
+    font-size: large;
+}
+.ali{
+    margin: auto;
+    color: black;
+    opacity: 0.8;
+    font-size:smaller;
+    margin-top: 15px;
+}
+.blue{
+    color:blue;
+margin-left:2px ;
+margin-top: 20px;
+}
+ .women::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .women:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .women{
+    position: relative;
+}
+
+
+.new .img3{
+    width: 70%;
+    height: 250px;
+    background-image: url(../c/img/new.jpg);
+margin: auto;
+background-repeat: no-repeat;
+background-size: contain;
+margin-top: 10px;
+}
+.new .lolo , .new i{
+    margin-top: -60;
+    opacity: 1;
+    font-size: small;
+    color: rgb(0, 0, 255);
+    opacity: 1;
+}
+.new .lolo{
+        color: rgb(0, 0, 0);
+}
+.new i{
+    margin-left: 15%;
+}
+.new h2{
+    margin: auto;
+    margin-top: 15px;
+    font-size: large;
+}
+.ali{
+    margin: auto;
+    color: black;
+    opacity: 0.8;
+    font-size:smaller;
+    margin-top: 15px;
+}
+.blue{
+    color:blue;
+margin-left:2px ;
+margin-top: 20px;
+}
+ .new::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .new:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .new{
+    position: relative;
+}
+.hover p:hover , .hover h2:hover , .hover:hover{
+    color: blue;
+} 
+
+.icon p{
+    color: black;
+}
+.laptop{
+    width: 100%;
+    height: 300px;
+    background-color: rgb(211, 192, 228);
+    margin-top: 150px;
+}
+.laptop i{
+float: left;
+margin-left: 30px;
+text-align: center;
+margin-top: 20px;
+}
+.sixteen{
+    margin-left: 35%;
+}
+.img4{
+    width: 300px;
+    height: 200px;
+    border-radius: 5px;
+    background-image: url(../c/img/back\ ground.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 37%;
+    margin-top: 15px;
+}
+.position{
+    width: 100%;
+    height: 500px;
+}
+.coffe{
+    width: 100%;
+    height: 400px;
+    background-image: url(../c/img/coffe.jpg);
+    margin-top: 50px;
+        margin-bottom: 50px;
+        background-attachment: fixed;
+    margin: auto;
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+.coffe div{
+    width: 200px;
+    height: 200px;
+    margin-top: auto;
+    float: left;
+    margin-left: 5%;
+}
+
+.coffe div{
+margin-top: 200px;
+}
+.coffe .users{
+    margin-left: 20%;
+}
+.coffe h3{
+    color: white;
+    margin-left: 22px;
+}
+.lpx{
+    color:rgb(181, 132, 227) ;
+     margin-left: 28px;
+}
+.coffe h4{
+    color: white;
+}
+.money{
+    width: 100%;
+    height: 600px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+ 
+}
+.money h1{
+    width: 100%;
+    height: 40px;
+    margin: auto;
+    margin-top: px;
+    margin-bottom: 20px;
+    color: black;
+    margin-left:525px ;
+}
+.money .went{
+    width: 50px;
+    height: 3px;
+        margin: auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    background-color: blue;
+    color: blue;
+}
+.money .divone , .money .divtow , .money .divthree{
+    margin: auto;
+    width: 30%;
+    height: 480px;
+    margin-left: 3%;
+    border: 3px rgb(121, 121, 210) solid;
+    border-radius: 5px;
+    float: left;
+}
+.money .squerone{
+    width: 100px;
+    height: 100px;
+    margin: auto;
+        border: 3px rgb(94, 94, 192) solid;
+    border-radius: 50px;
+}
+.squerone h4{
+    margin: 5px 20px;
+}
+.squerone h2{
+    margin-top: 5px;
+}
+.money h5 , .money h3{
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+.money button{
+    margin-left: 37%;
+    background-color: white;
+    color: black;
+    border-radius: 5px;
+    border: 2px rgb(94, 94, 192) solid;
+}
+ .divone::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .divone:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+   .divone{
+    position: relative;
+}
+ .divthree::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .divthree:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .divthree{
+    position: relative;
+}
+ .divtow::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f9f;
+    visibility: hidden;
+    opacity: 0;
+    transition: 2s;
+ }
+  .divtow:hover::after{
+    width: 100%;
+    opacity: 0.8;
+    visibility: visible;
+  }
+ .divtow{
+    position: relative;
+}
+.sub{
+    position: relative;
+}
+.submenu{
+    position: absolute;
+    width: 150px;
+    height: 250px;
+    top: -2px;
+    left: -32px;
+    background-color: rgb(255, 255, 255);
+    opacity: 0;
+    visibility: hidden;
+    border-radius: 5px;
+}
+.submenu li{
+    width: 150px;
+    margin: 30px;
+}
+.sub:hover .submenu{
+    visibility: visible;
+    opacity: 1;
+}
+.crown p{
+    margin-top: 20px;
+}
+.backgroundimage{
+        width: 100%;
+    height: 400px;
+    background-image: url(../c/img/tree.jpg);
+    margin-top: 50px;
+        margin-bottom: 100px;
+        background-attachment: fixed;
+    margin: auto;
+background-repeat: no-repeat;
+background-size: cover;
+position: relative;
+}
+.tirn{
+    width: 40%;
+    height: 100%;
+    /* background-color: #255; */
+    margin-left: 60%;
+    position: absolute;
+margin-top: 150px;
+}
+.vulue{
+    width: 40%;
+    height: 100%;
+    margin-left: 10%;
+    /* background-color:rgb(199, 21, 21) ; */
+    position: absolute;
+    margin-top: 150px;
+}
+.ground{
+    width: 100px;
+    height: 100px;
+    background-image: url(../c/img/ground.jpg);
+    border-radius: 50px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image{
+    width: 100px;
+    height: 100px;
+    background-image: url(../c/img/image.jpg);
+    border-radius: 50px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.backgroundimage h2 , .backgroundimage h3 , .backgroundimage p{
+    margin: auto;
+    text-align: center;
+
+}
+.backgroundimage h2{
+    width: 50%;
+    margin-top: -75px;
+}
+.backgroundimage p{
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
